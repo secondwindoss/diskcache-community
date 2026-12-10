@@ -8,6 +8,7 @@
 <p align="center">
   <a href="https://pypi.org/project/diskcache-community/"><img alt="PyPI downloads per day" src="https://img.shields.io/pypi/dd/diskcache-community.svg"></a>
   <a href="https://pypi.org/project/diskcache-community/"><img alt="PyPI downloads per week" src="https://img.shields.io/pypi/dw/diskcache-community.svg"></a>
+  <a href="https://pypi.org/project/diskcache-community/"><img alt="PyPI downloads per month" src="https://img.shields.io/pypi/dm/diskcache-community.svg"></a>
 </p>
 
 <h4><p align="center">
